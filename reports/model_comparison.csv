@@ -1,0 +1,10 @@
+model_name,model_family,imbalance_strategy,accuracy,precision,recall,f1_score,roc_auc,tn,fp,fn,tp
+Logistic Regression (Class-Weighted),Logistic Regression,Class Weights (balanced),0.7653,0.369,0.6596,0.4733,0.7986,194,53,16,31
+Logistic Regression (SMOTE),Logistic Regression,SMOTE (train only),0.7687,0.3636,0.5957,0.4516,0.7902,198,49,19,28
+Decision Tree (Class-Weighted),Decision Tree,Class Weights (balanced),0.7721,0.3571,0.5319,0.4274,0.6517,202,45,22,25
+Random Forest (Class-Weighted),Random Forest,Class Weights (balanced),0.8333,0.4773,0.4468,0.4615,0.7821,224,23,26,21
+Decision Tree (SMOTE),Decision Tree,SMOTE (train only),0.7585,0.3,0.383,0.3364,0.6355,205,42,29,18
+Logistic Regression (Baseline),Logistic Regression,Baseline (None),0.8639,0.6296,0.3617,0.4595,0.8084,237,10,30,17
+Random Forest (SMOTE),Random Forest,SMOTE (train only),0.8197,0.425,0.3617,0.3908,0.7303,224,23,30,17
+Decision Tree (Baseline),Decision Tree,Baseline (None),0.8333,0.45,0.1915,0.2687,0.658,236,11,38,9
+Random Forest (Baseline),Random Forest,Baseline (None),0.8299,0.3636,0.0851,0.1379,0.7882,240,7,43,4

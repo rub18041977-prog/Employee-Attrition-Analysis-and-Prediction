@@ -1,0 +1,5 @@
+promotion_group,total_employees,attrition_count,attrition_rate_pct,avg_monthly_income
+0 years,581,110,18.93,5499.64
+1-2 years,516,76,14.73,5945.66
+3-5 years,158,16,10.13,8025.7
+6+ years,215,35,16.28,9432.55

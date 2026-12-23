@@ -1,0 +1,12 @@
+issue,rule_applied,rows_affected
+Missing values check,Checked all 35 columns for null/NaN values; none imputed or dropped.,0
+Duplicate rows check,Checked full-row duplicates (drop_duplicates if > 0).,0
+Duplicate EmployeeNumber check,Verified EmployeeNumber uniqueness across all employee records.,0
+Inconsistent text / whitespace check,Stripped leading/trailing whitespace across all string columns.,0
+Invalid numeric or tenure consistency check,"Verified Age >= 18, MonthlyIncome > 0, DistanceFromHome >= 1, and tenure hierarchy consistency; all employee records preserved.",0
+Unnecessary column: EmployeeCount,Removed column 'EmployeeCount'. Constant column (every row equals 1; zero variance). Zero employee rows deleted.,1470
+Unnecessary column: StandardHours,Removed column 'StandardHours'. Constant column (every row equals 80; zero variance). Zero employee rows deleted.,1470
+Unnecessary column: Over18,Removed column 'Over18'. Constant column (every row equals 'Y'; zero variance). Zero employee rows deleted.,1470
+Unnecessary column: EmployeeNumber,Removed column 'EmployeeNumber'. Unique employee identifier with no predictive or analytical feature value. Zero employee rows deleted.,1470
+Target variable encoding (modeling dataset),"Mapped Attrition ('Yes' -> 1, 'No' -> 0) in separate modeling dataset.",1470
+Categorical feature encoding (modeling dataset),"Applied deterministic binary/ordinal mapping (OverTime, BusinessTravel) and one-hot encoding (drop_first=True) on nominal columns; numeric scaling deferred until after train-test split to avoid data leakage.",1470

@@ -1,0 +1,4 @@
+department_name,total_employees,attrition_count,attrition_rate_pct,share_of_total_attrition_pct
+Sales,446,92,20.63,38.82
+Human Resources,63,12,19.05,5.06
+Research & Development,961,133,13.84,56.12

@@ -1,0 +1,146 @@
+{
+  "overall": {
+    "total_employees": 1470,
+    "employees_left": 237,
+    "employees_retained": 1233,
+    "overall_attrition_rate_pct": 16.12,
+    "average_monthly_income": 6502.93,
+    "average_age": 36.92
+  },
+  "attrition_by_department": [
+    {
+      "Department": "Sales",
+      "total_employees": 446,
+      "attrition_count": 92,
+      "attrition_rate_pct": 20.63
+    },
+    {
+      "Department": "Human Resources",
+      "total_employees": 63,
+      "attrition_count": 12,
+      "attrition_rate_pct": 19.05
+    },
+    {
+      "Department": "Research & Development",
+      "total_employees": 961,
+      "attrition_count": 133,
+      "attrition_rate_pct": 13.84
+    }
+  ],
+  "attrition_by_job_role": [
+    {
+      "JobRole": "Sales Representative",
+      "total_employees": 83,
+      "attrition_count": 33,
+      "attrition_rate_pct": 39.76
+    },
+    {
+      "JobRole": "Laboratory Technician",
+      "total_employees": 259,
+      "attrition_count": 62,
+      "attrition_rate_pct": 23.94
+    },
+    {
+      "JobRole": "Human Resources",
+      "total_employees": 52,
+      "attrition_count": 12,
+      "attrition_rate_pct": 23.08
+    },
+    {
+      "JobRole": "Sales Executive",
+      "total_employees": 326,
+      "attrition_count": 57,
+      "attrition_rate_pct": 17.48
+    },
+    {
+      "JobRole": "Research Scientist",
+      "total_employees": 292,
+      "attrition_count": 47,
+      "attrition_rate_pct": 16.1
+    },
+    {
+      "JobRole": "Manufacturing Director",
+      "total_employees": 145,
+      "attrition_count": 10,
+      "attrition_rate_pct": 6.9
+    },
+    {
+      "JobRole": "Healthcare Representative",
+      "total_employees": 131,
+      "attrition_count": 9,
+      "attrition_rate_pct": 6.87
+    },
+    {
+      "JobRole": "Manager",
+      "total_employees": 102,
+      "attrition_count": 5,
+      "attrition_rate_pct": 4.9
+    },
+    {
+      "JobRole": "Research Director",
+      "total_employees": 80,
+      "attrition_count": 2,
+      "attrition_rate_pct": 2.5
+    }
+  ],
+  "attrition_by_age_group": [
+    {
+      "AgeGroup": "18-25",
+      "total_employees": 123,
+      "attrition_count": 44,
+      "attrition_rate_pct": 35.77
+    },
+    {
+      "AgeGroup": "26-35",
+      "total_employees": 606,
+      "attrition_count": 116,
+      "attrition_rate_pct": 19.14
+    },
+    {
+      "AgeGroup": "36-45",
+      "total_employees": 468,
+      "attrition_count": 43,
+      "attrition_rate_pct": 9.19
+    },
+    {
+      "AgeGroup": "46-55",
+      "total_employees": 226,
+      "attrition_count": 26,
+      "attrition_rate_pct": 11.5
+    },
+    {
+      "AgeGroup": "56+",
+      "total_employees": 47,
+      "attrition_count": 8,
+      "attrition_rate_pct": 17.02
+    }
+  ],
+  "attrition_by_gender": [
+    {
+      "Gender": "Male",
+      "total_employees": 882,
+      "attrition_count": 150,
+      "attrition_rate_pct": 17.01
+    },
+    {
+      "Gender": "Female",
+      "total_employees": 588,
+      "attrition_count": 87,
+      "attrition_rate_pct": 14.8
+    }
+  ],
+  "attrition_by_overtime": [
+    {
+      "OverTime": "Yes",
+      "total_employees": 416,
+      "attrition_count": 127,
+      "attrition_rate_pct": 30.53
+    },
+    {
+      "OverTime": "No",
+      "total_employees": 1054,
+      "attrition_count": 110,
+      "attrition_rate_pct": 10.44
+    }
+  ]
+}
